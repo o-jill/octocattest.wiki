@@ -1,3 +1,3 @@
 Welcome to the octocattest wiki!
 
-link to [test|test]!
+link to [[first test page|test01]]!
